@@ -123,4 +123,4 @@ playlist_tracks — playlist_id (FK), track_id (FK)   [many-to-many]
 
 ## Author
 
-Built by [Venkatesh Peddapeta](mailto:venkatesh.peddapeta2@trivinna.com)
+Built by [Manepalli Bharath bharath3890@gmail.com]
