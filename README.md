@@ -1,5 +1,5 @@
 # StreamPulse — Open-Audio Streaming Platform
-
+https://www.linkedin.com/posts/manepalli-bharath-247b3b233_frontenddevelopment-webdevelopment-javascript-ugcPost-7475202442733703168-f01k/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADpd8pcBASK4SbxM8FnM7UvXnxdQEQJG1RU
 A full-stack music streaming web application built with **React 18**, **PHP (OOP/PDO)**, and **MySQL** — designed to Dribbble/Behance quality standards with a rich feature set.
 
 ---
